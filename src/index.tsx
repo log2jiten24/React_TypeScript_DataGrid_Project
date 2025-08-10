@@ -1,8 +1,13 @@
+
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import { ModuleRegistry, AllCommunityModule } from 'ag-grid-community';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+
+// Register all AG Grid community modules
+ModuleRegistry.registerModules([AllCommunityModule]);
 
 const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
